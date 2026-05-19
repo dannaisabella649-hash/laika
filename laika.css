@@ -1,0 +1,232 @@
+.bg-dark-purple { background-color: #3b1c54 !important; }
+.bg-light-purple { background-color: #63308a !important; }
+.bg-purple { background-color: #502375 !important; }
+.text-purple { color: #63308a !important; }
+.text-purple-icon { color: #63308a; }
+
+.main-logo {
+    height: 38px;
+    width: auto;
+    display: block;
+}
+
+.custom-city-dropdown .btn {
+    background-color: #63308a !important;
+    border: none !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    padding: 8px 16px !important;
+}
+
+.custom-city-dropdown .btn:hover {
+    background-color: #502375 !important;
+}
+
+.custom-city-menu {
+    max-height: 300px;
+    overflow-y: auto;
+    width: 250px;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.08) !important;
+    padding: 6px 0 !important;
+}
+
+.custom-city-menu .dropdown-item {
+    color: #4a5568 !important;
+    padding: 10px 18px !important;
+    font-size: 15px;
+    font-weight: 500;
+    border: none !important;
+    background: transparent !important;
+}
+
+.custom-city-menu .dropdown-item:hover {
+    background-color: #f8f9fa !important;
+    color: #63308a !important;
+}
+
+.custom-city-menu .dropdown-item i {
+    color: #718096 !important;
+    font-size: 15px;
+}
+
+.custom-city-menu::-webkit-scrollbar,
+.accordion-body::-webkit-scrollbar {
+    width: 6px;
+}
+.custom-city-menu::-webkit-scrollbar-thumb,
+.accordion-body::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 4px;
+}
+
+.custom-offcanvas {
+    width: 280px !important;
+}
+
+.custom-offcanvas a {
+    text-decoration: none;
+}
+
+.nav-link-custom {
+    transition: color 0.2s ease;
+}
+
+.nav-link-custom:hover {
+    color: #63308a !important;
+}
+
+.custom-hover-menu {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 8px;
+    margin-bottom: -8px;
+}
+
+.custom-hover-menu .dropdown-content {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    background-color: #ffffff;
+    list-style: none;
+    padding: 6px 0;
+    margin: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    z-index: 1050;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.custom-hover-menu:hover .dropdown-content,
+.custom-hover-menu:focus-within .dropdown-content {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.custom-hover-menu .dropdown-content a {
+    display: block;
+    padding: 8px 16px;
+    color: #4a5568;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.15s ease;
+}
+
+.custom-hover-menu .dropdown-content a:hover {
+    background-color: #f8f9fa;
+    color: #63308a;
+}
+
+#carouselPetAmigo .carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.custom-banner {
+    height: 140px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.bg-perro { background-color: #fff4d4 !important; }
+.bg-gato { background-color: #e3f2fd !important; }
+
+.banner-img-container {
+    width: 40%;
+    max-width: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-img {
+    max-height: 120px;
+    object-fit: contain;
+}
+
+.btn-laika-purple, .btn-add-cart {
+    background-color: #63308a !important;
+    color: white !important;
+    border: none;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.btn-laika-purple:hover, .btn-add-cart:hover {
+    background-color: #4b2168 !important;
+}
+
+.btn-add-cart {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.card {
+    border: 1px solid #f0f0f0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.product-card-img {
+    height: 180px;
+    object-fit: contain;
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    #carouselPetAmigo .carousel-item img {
+        height: 220px;
+    }
+}
+
+@media (min-width: 992px) {
+    .custom-banner {
+        height: 200px;
+    }
+    .banner-img-container {
+        width: 45%;
+        max-width: 220px;
+    }
+    .banner-img {
+        max-height: 180px;
+    }
+}
+@media (min-width: 992px) {
+    .custom-grid-laika {
+        display: grid !important;
+        grid-template-columns: 1.2fr 1fr 1fr !important;
+        grid-template-rows: 1fr 1fr !important;
+        gap: 1.5rem !important;
+    }
+
+    .custom-grid-laika > div {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: none !important;
+    }
+
+    .custom-grid-laika > div:nth-child(1) {
+        grid-row: span 2 !important;
+    }
+}
